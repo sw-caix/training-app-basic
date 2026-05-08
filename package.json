@@ -1,0 +1,26 @@
+{
+  "name": "nodejs-project",
+  "version": "1.0.0",
+  "description": "nodejs studying",
+  "keywords": [
+    "traning"
+  ],
+  "homepage": "https://github.com/sw-caix/training-app-basic#readme",
+  "bugs": {
+    "url": "https://github.com/sw-caix/training-app-basic/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sw-caix/training-app-basic.git"
+  },
+  "license": "ISC",
+  "author": "caixiaoyi",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "yards": "^0.1.4"
+  }
+}
